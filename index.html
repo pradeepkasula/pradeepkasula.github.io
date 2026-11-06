@@ -3,128 +3,200 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pradeep Kasula | Portfolio</title>
-  <meta name="description" content="Portfolio of Pradeep Kasula.">
+  <title>Pradeep Kasula | Principal Engineer</title>
+  <meta name="description" content="Pradeep Kasula, Principal Engineer at Majesco. Java, Spring Boot, React, microservices, Kafka, AWS and Gen AI.">
+  <meta property="og:title" content="Pradeep Kasula | Principal Engineer">
+  <meta property="og:description" content="18+ years building scalable distributed systems. Java, React, AWS, Gen AI and AI agents.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='white'%3EPK%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div id="progress" aria-hidden="true"></div>
+
   <header class="nav">
-    <a class="brand" href="#top">PK</a>
-    <nav>
+    <a class="brand" href="#top"><span class="mono">PK</span> Pradeep Kasula</a>
+    <nav id="menu">
       <a href="#about">About</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button id="theme" aria-label="Toggle dark mode">◐</button>
+    <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
   </header>
 
   <main id="top">
     <section class="hero">
-      <p class="eyebrow">Hello, I'm</p>
-      <h1>Pradeep Kasula</h1>
-      <p class="lead">Principal Engineer at Majesco</p>
-      <ul class="chips hero-chips">
-        <li>Java</li><li>React</li><li>Spring Boot</li><li>Microservices</li><li>Kafka</li>
-        <li>Gen AI</li><li>AI Agents</li><li>Agentic AI</li><li>AWS 3x Certified</li><li>AI Tools</li><li>System Design</li>
-      </ul>
-      <div class="cta">
-        <a class="btn" href="mailto:Pradeep.Kasula@gmail.com">Get in touch</a>
-        <a class="btn ghost" href="https://www.linkedin.com/in/pradeep-kasula-7b740931/" target="_blank" rel="noopener">LinkedIn</a>
+      <div class="blob b1"></div><div class="blob b2"></div>
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Pradeep Kasula</h1>
+        <p class="lead">Principal Engineer at Majesco</p>
+        <p class="rotator" aria-live="polite">I build <span id="rotate">scalable distributed systems</span></p>
+        <ul class="chips hero-chips">
+          <li>Java</li><li>React</li><li>Spring Boot</li><li>Microservices</li><li>Kafka</li>
+          <li>Gen AI</li><li>AI Agents</li><li>Agentic AI</li><li>AWS 3x Certified</li><li>AI Tools</li><li>System Design</li>
+        </ul>
+        <div class="cta">
+          <a class="btn" href="mailto:Pradeep.Kasula@gmail.com">Get in touch</a>
+          <a class="btn ghost" href="https://www.linkedin.com/in/pradeep-kasula-7b740931/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="avatar" role="img" aria-label="Pradeep Kasula monogram">
+        <span>PK</span>
       </div>
     </section>
 
-    <section id="about">
+    <section class="stats reveal" aria-label="Highlights">
+      <div><strong data-count="18" data-suffix="+">0</strong><span>Years of experience</span></div>
+      <div><strong data-count="13" data-suffix="+">0</strong><span>Years at Vitech</span></div>
+      <div><strong data-count="3" data-suffix="x">0</strong><span>AWS certified</span></div>
+      <div><strong data-count="2">0</strong><span>Degrees in Computer Science</span></div>
+    </section>
+
+    <section id="about" class="reveal">
       <h2>About</h2>
       <p>Highly skilled Software Development Professional with 18+ years of expertise in designing and developing scalable, high-performance, and secure products and applications using advanced Java/JEE technologies. Proven track record in diverse roles, including Tech Lead, Senior Engineer, Scrum Master, and Mentor, with strong experience building scalable distributed systems from scratch.</p>
       <p>Domain expertise spans the Benefits, Insurance and Investment domains at Vitech, now Majesco, where I optimized product performance and worked on big data initiatives.</p>
       <h3>Key areas of focus</h3>
-      <ul class="chips">
-        <li>Frontend Architecture</li><li>React Ecosystem (React, Redux, Material UI)</li><li>Platform Engineering</li>
-        <li>Developer Productivity &amp; Tooling</li><li>Monorepo &amp; Modular Architecture</li>
-        <li>CI/CD and Automated Testing</li><li>Legacy System Modernization</li><li>AI-Assisted Development Tooling</li>
-      </ul>
+      <div class="focus">
+        <div class="card"><span class="ico">◧</span>Frontend Architecture</div>
+        <div class="card"><span class="ico">⚛</span>React Ecosystem <small>React, Redux, Material UI</small></div>
+        <div class="card"><span class="ico">⚙</span>Platform Engineering</div>
+        <div class="card"><span class="ico">⚡</span>Developer Productivity &amp; Tooling</div>
+        <div class="card"><span class="ico">▦</span>Monorepo &amp; Modular Architecture</div>
+        <div class="card"><span class="ico">↻</span>CI/CD and Automated Testing</div>
+        <div class="card"><span class="ico">⇪</span>Legacy System Modernization</div>
+        <div class="card"><span class="ico">✦</span>AI-Assisted Development Tooling</div>
+      </div>
       <p>Open to exciting opportunities and collaborations in the software development landscape. Let's connect and explore possibilities!</p>
     </section>
 
-    <section id="experience">
+    <section id="experience" class="reveal">
       <h2>Experience</h2>
       <div class="timeline">
         <article class="item">
-          <div class="when">Jan 2026 – Present · 11 mos</div>
-          <h3>Principal Engineer · Majesco</h3>
-          <p class="meta">Full-time · Hyderabad, Telangana, India · Remote</p>
-          <ul class="chips small">
-            <li>Java and J2EE</li><li>Spring</li>
-          </ul>
-          <ul>
-            <li>Lead platform architecture, developer experience, and modernization strategy for enterprise insurance SaaS products.</li>
-            <li>Drive standards across CI/CD, testing infrastructure, and component architecture to enable scalable, high-quality delivery across engineering teams.</li>
-          </ul>
+          <div class="logo-badge" aria-hidden="true">M</div>
+          <div class="body">
+            <div class="when">Jan 2026 – Present · 11 mos</div>
+            <h3>Principal Engineer · Majesco</h3>
+            <p class="meta">Full-time · Hyderabad, Telangana, India · Remote</p>
+            <ul class="chips small"><li>Java and J2EE</li><li>Spring</li></ul>
+            <ul>
+              <li>Lead platform architecture, developer experience, and modernization strategy for enterprise insurance SaaS products.</li>
+              <li>Drive standards across CI/CD, testing infrastructure, and component architecture to enable scalable, high-quality delivery across engineering teams.</li>
+            </ul>
+          </div>
         </article>
         <article class="item">
-          <div class="when">Jul 2012 – Jan 2026 · 13 yrs 7 mos</div>
-          <h3>Principal Developer · Vitech Systems Group</h3>
-          <p class="meta">Full-time · Hyderabad, Telangana, India · Hybrid</p>
-          <ul class="chips small">
-            <li>Spring Boot</li><li>Amazon Web Services (AWS)</li>
-          </ul>
-          <ul>
-            <li>Contributed to Benefits, Insurance and Investment domain projects, optimizing product performance and working on big data initiatives.</li>
-            <li>Worked on document and image processing, batch processing, report generation using Jasper Studio, and a query generation tool.</li>
-            <li>Built a next-generation digital project using React, MongoDB, Spring Reactive with Spring Boot, GraphQL, and microservices.</li>
-          </ul>
+          <div class="logo-badge alt" aria-hidden="true">V</div>
+          <div class="body">
+            <div class="when">Jul 2012 – Jan 2026 · 13 yrs 7 mos</div>
+            <h3>Principal Developer · Vitech Systems Group</h3>
+            <p class="meta">Full-time · Hyderabad, Telangana, India · Hybrid</p>
+            <ul class="chips small"><li>Spring Boot</li><li>Amazon Web Services (AWS)</li></ul>
+            <ul>
+              <li>Contributed to Benefits, Insurance and Investment domain projects, optimizing product performance and working on big data initiatives.</li>
+              <li>Worked on document and image processing, batch processing, report generation using Jasper Studio, and a query generation tool.</li>
+              <li>Built a next-generation digital project using React, MongoDB, Spring Reactive with Spring Boot, GraphQL, and microservices.</li>
+            </ul>
+          </div>
         </article>
       </div>
     </section>
 
-    <section id="skills">
+    <section id="skills" class="reveal">
       <h2>Skills</h2>
-      <h3>Backend</h3>
-      <ul class="chips">
-        <li>Java</li><li>J2EE</li><li>Spring</li><li>Spring Boot</li><li>JPA</li><li>Hibernate</li>
-        <li>RESTful Web Services</li><li>GraphQL</li><li>Kafka</li><li>Solr</li><li>Docker</li><li>Python</li>
-      </ul>
-      <h3>Databases</h3>
-      <ul class="chips">
-        <li>PostgreSQL</li><li>MySQL</li><li>Oracle</li><li>DynamoDB</li>
-      </ul>
-      <h3>Cloud</h3>
-      <ul class="chips"><li>AWS (3x Certified)</li></ul>
-      <h3>Monitoring</h3>
-      <ul class="chips">
-        <li>AWS CloudWatch</li><li>Kibana</li><li>Splunk</li>
-      </ul>
-      <h3>AI</h3>
-      <ul class="chips">
-        <li>Generative AI</li><li>RAG</li><li>AI Agents</li><li>Agentic AI</li><li>Kiro</li><li>Cursor</li><li>AWS Bedrock</li>
+      <div class="filters" role="tablist" aria-label="Filter skills">
+        <button class="on" data-f="all">All</button>
+        <button data-f="backend">Backend</button>
+        <button data-f="db">Databases</button>
+        <button data-f="cloud">Cloud</button>
+        <button data-f="mon">Monitoring</button>
+        <button data-f="ai">AI</button>
+      </div>
+      <ul class="skills" id="skillList">
+        <!-- Backend -->
+        <li data-c="backend"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" alt="" loading="lazy">Java</li>
+        <li data-c="backend"><span class="ic txt">EE</span>J2EE</li>
+        <li data-c="backend"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" alt="" loading="lazy">Spring</li>
+        <li data-c="backend"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/spring/spring-original.svg" alt="" loading="lazy">Spring Boot</li>
+        <li data-c="backend"><span class="ic txt">JPA</span>JPA</li>
+        <li data-c="backend"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/hibernate/hibernate-original.svg" alt="" loading="lazy">Hibernate</li>
+        <li data-c="backend"><span class="ic txt">API</span>RESTful Web Services</li>
+        <li data-c="backend"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/graphql/graphql-plain.svg" alt="" loading="lazy">GraphQL</li>
+        <li data-c="backend"><img class="ic inv" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/apachekafka/apachekafka-original.svg" alt="" loading="lazy">Kafka</li>
+        <li data-c="backend"><span class="ic txt">Sx</span>Solr</li>
+        <li data-c="backend"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="" loading="lazy">Docker</li>
+        <li data-c="backend"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="" loading="lazy">Python</li>
+        <li data-c="backend"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="" loading="lazy">React</li>
+        <li data-c="backend"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/redux/redux-original.svg" alt="" loading="lazy">Redux</li>
+        <li data-c="backend"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/materialui/materialui-original.svg" alt="" loading="lazy">Material UI</li>
+        <!-- Databases -->
+        <li data-c="db"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" loading="lazy">PostgreSQL</li>
+        <li data-c="db"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg" alt="" loading="lazy">MySQL</li>
+        <li data-c="db"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/oracle/oracle-original.svg" alt="" loading="lazy">Oracle</li>
+        <li data-c="db"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dynamodb/dynamodb-original.svg" alt="" loading="lazy">DynamoDB</li>
+        <li data-c="db"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg" alt="" loading="lazy">MongoDB</li>
+        <!-- Cloud -->
+        <li data-c="cloud"><img class="ic inv" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="" loading="lazy">AWS (3x Certified)</li>
+        <!-- Monitoring -->
+        <li data-c="mon"><span class="ic txt">CW</span>AWS CloudWatch</li>
+        <li data-c="mon"><img class="ic" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/kibana/kibana-original.svg" alt="" loading="lazy">Kibana</li>
+        <li data-c="mon"><span class="ic txt">Sp</span>Splunk</li>
+        <!-- AI -->
+        <li data-c="ai"><span class="ic txt">AI</span>Generative AI</li>
+        <li data-c="ai"><span class="ic txt">RAG</span>RAG</li>
+        <li data-c="ai"><span class="ic txt">AG</span>AI Agents</li>
+        <li data-c="ai"><span class="ic txt">AA</span>Agentic AI</li>
+        <li data-c="ai"><span class="ic txt">Ki</span>Kiro</li>
+        <li data-c="ai"><span class="ic txt">Cu</span>Cursor</li>
+        <li data-c="ai"><span class="ic txt">BR</span>AWS Bedrock</li>
       </ul>
     </section>
 
-    <section id="education">
+    <section id="education" class="reveal">
       <h2>Education</h2>
       <article class="item">
-        <div class="when">2002 – 2005</div>
-        <h3>MCA, Computer Science · Acharya Nagarjuna University</h3>
-        <p class="meta">Bachelor of Degree and MCA</p>
+        <div class="logo-badge" aria-hidden="true">ANU</div>
+        <div class="body">
+          <div class="when">2002 – 2005</div>
+          <h3>MCA, Computer Science · Acharya Nagarjuna University</h3>
+          <p class="meta">Bachelor of Degree and MCA</p>
+        </div>
       </article>
       <article class="item">
-        <div class="when">May 1999 – Jun 2002</div>
-        <h3>Bachelor of Computers, Computer Science · Acharya Nagarjuna University</h3>
-        <p class="meta">Bachelor of computers</p>
+        <div class="logo-badge" aria-hidden="true">ANU</div>
+        <div class="body">
+          <div class="when">May 1999 – Jun 2002</div>
+          <h3>Bachelor of Computers, Computer Science · Acharya Nagarjuna University</h3>
+          <p class="meta">Bachelor of computers</p>
+        </div>
       </article>
     </section>
 
-    <section id="contact">
+    <section id="contact" class="reveal">
       <h2>Contact</h2>
       <p>Let's connect.</p>
-      <p>Email: <a href="mailto:Pradeep.Kasula@gmail.com">Pradeep.Kasula@gmail.com</a></p>
-      <p>LinkedIn: <a href="https://www.linkedin.com/in/pradeep-kasula-7b740931/" target="_blank" rel="noopener">linkedin.com/in/pradeep-kasula-7b740931</a></p>
+      <div class="contact-row">
+        <a class="contact-card" href="mailto:Pradeep.Kasula@gmail.com">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <span>Pradeep.Kasula@gmail.com</span>
+        </a>
+        <button class="contact-card" id="copy" type="button" aria-label="Copy email address">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+          <span id="copyLabel">Copy email</span>
+        </button>
+        <a class="contact-card" href="https://www.linkedin.com/in/pradeep-kasula-7b740931/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+      </div>
     </section>
   </main>
 
   <footer>© <span id="year"></span> Pradeep Kasula</footer>
+  <button id="toTop" aria-label="Back to top" title="Back to top">↑</button>
   <script src="script.js"></script>
 </body>
 </html>
