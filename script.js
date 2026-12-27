@@ -55,11 +55,24 @@ const links = $$('#menu a');
 const spy = new IntersectionObserver(entries => {
   entries.forEach(e => {
     if (e.isIntersecting) {
-      links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+      const h = document.documentElement;
+      if (h.scrollHeight - h.clientHeight - h.scrollTop < 8) return;
+      setActive(e.target.id);
     }
   });
 }, { rootMargin: '-45% 0px -50% 0px' });
 $$('main section[id]').forEach(s => spy.observe(s));
+
+/* near the page bottom, the short last section (Contact) never reaches the observer band: force it active */
+function setActive(id) {
+  links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+  const on = links.find(a => a.classList.contains('active'));
+  if (on) { const m = on.parentElement; if (m.scrollWidth > m.clientWidth) m.scrollTo({ left: on.offsetLeft - 16, behavior: 'smooth' }); }
+}
+addEventListener('scroll', () => {
+  const h = document.documentElement;
+  if (h.scrollHeight - h.clientHeight - h.scrollTop < 8) setActive('contact');
+}, { passive: true });
 
 /* skill filters */
 $$('.filters button').forEach(btn => btn.addEventListener('click', () => {

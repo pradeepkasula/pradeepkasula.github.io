@@ -113,7 +113,11 @@ footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.9rem}
 .reveal.in{opacity:1;transform:none}
 
 @media (max-width:720px){
-  .nav nav{display:none}.nav{justify-content:space-between}
+  .nav{flex-wrap:wrap;justify-content:space-between;row-gap:.4rem}
+  .nav nav{order:3;width:100%;margin-left:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding-bottom:.2rem}
+  .nav nav::-webkit-scrollbar{display:none}
+  .nav nav a{flex:none;font-size:.88rem}
+  html{scroll-padding-top:7rem}
   .hero{flex-direction:column-reverse;align-items:flex-start;padding-top:3rem}
   .avatar{width:130px;height:130px}.avatar span{font-size:2.4rem}
   .stats{grid-template-columns:repeat(2,1fr)}
