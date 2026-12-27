@@ -88,6 +88,17 @@ h1{font-size:clamp(2.4rem,7vw,3.9rem);line-height:1.1;margin:.2rem 0 .6rem}
 .ic.txt{display:grid;place-items:center;border-radius:6px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);font-size:.6rem;font-weight:800}
 :root[data-theme="dark"] .ic.inv{filter:invert(1)}
 
+/* projects */
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1rem;margin-top:1.2rem}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.2rem;transition:.2s}
+.proj:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--accent)}
+.proj h3{margin:0 0 .4rem;font-size:1rem}
+.proj h3 a{text-decoration:none}
+.proj h3 a:hover{text-decoration:underline}
+.proj p{margin:0 0 .7rem;color:var(--muted);font-size:.9rem}
+.proj .chips.small{margin-bottom:.4rem}
+.proj .chips.small:last-child{margin-bottom:0}
+
 /* contact */
 .contact-row{display:flex;flex-wrap:wrap;gap:.8rem}
 .contact-card{display:flex;align-items:center;gap:.6rem;padding:.8rem 1.1rem;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--fg);text-decoration:none;font:inherit;font-weight:600;cursor:pointer;transition:.2s}
