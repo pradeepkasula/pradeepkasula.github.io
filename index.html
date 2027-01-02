@@ -8,7 +8,15 @@
   <meta property="og:title" content="Pradeep Kasula | Principal Engineer">
   <meta property="og:description" content="18+ years building scalable distributed systems. Java, React, AWS, Gen AI and AI agents.">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='white'%3EPK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <script>
+    /* apply saved theme before first paint: Purple Theme is the default */
+    (function(){var r=document.documentElement,p='purple',t=null;try{p=localStorage.getItem('palette')||'purple';t=localStorage.getItem('theme')}catch(e){}
+    if(p!=='legacy')p='purple';r.dataset.palette=p;
+    r.dataset.theme=t||(p==='purple'||matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();
+  </script>
 </head>
 <body>
   <div id="progress" aria-hidden="true"></div>
@@ -25,6 +33,13 @@
       <a href="https://pradeepkasula.github.io/MyInterviewPlaybook/" target="_blank" rel="noopener">My Interview Playbook ↗</a>
       <a href="AI_NEWS_2026-12-29.html">Today AI News</a>
     </nav>
+    <div class="apply-theme">
+      <label for="palette">Apply Theme</label>
+      <select id="palette" aria-label="Apply Theme">
+        <option value="purple">Purple Theme</option>
+        <option value="legacy">Legacy Theme</option>
+      </select>
+    </div>
     <button id="theme" aria-label="Toggle dark mode" title="Toggle dark mode">◐</button>
   </header>
 

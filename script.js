@@ -6,11 +6,13 @@ $('#year').textContent = new Date().getFullYear();
 
 /* theme */
 const root = document.documentElement;
-try {
-  const saved = localStorage.getItem('theme');
-  if (saved) root.dataset.theme = saved;
-  else if (matchMedia('(prefers-color-scheme: dark)').matches) root.dataset.theme = 'dark';
-} catch (e) {}
+/* light/dark and palette are applied before paint by the inline script in <head> */
+const palette = $('#palette');
+palette.value = root.dataset.palette === 'legacy' ? 'legacy' : 'purple';
+palette.addEventListener('change', () => {
+  root.dataset.palette = palette.value;
+  try { localStorage.setItem('palette', palette.value); } catch (e) {}
+});
 $('#theme').addEventListener('click', () => {
   const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
   root.dataset.theme = next;
