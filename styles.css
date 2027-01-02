@@ -134,7 +134,11 @@ footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.9rem}
 :root[data-palette="purple"][data-theme="dark"]{--bg:#2b2554;--fg:#dedaf0;--muted:#bbb4da;--accent:#b7a9ff;--accent2:#ffad66;--card:#3d3573;--line:#51478f;--shadow:0 6px 24px rgba(0,0,0,.35);--tint:#332c62;--hero-bg:#40358a;--on-accent:#241d4d;--ink:#f6f4ff}
 body{font-family:var(--font)}
 :root[data-palette="purple"] h1,:root[data-palette="purple"] h2,:root[data-palette="purple"] h3{color:var(--ink);font-weight:700}
-:root[data-palette="purple"] .nav nav a{font-weight:600;padding:.4rem .9rem}
+:root[data-palette="purple"] .brand{white-space:nowrap}
+:root[data-palette="purple"] .nav nav{align-items:center;gap:.1rem;min-width:0;overflow-x:auto;scrollbar-width:none}
+:root[data-palette="purple"] .nav nav::-webkit-scrollbar{display:none}
+:root[data-palette="purple"] .nav nav a{font-weight:600;padding:.35rem .55rem;font-size:.85rem;white-space:nowrap;flex:none}
+@media (max-width:1340px){.apply-theme label{display:none}}
 :root[data-palette="purple"] .nav nav a:hover{background:var(--tint)}
 :root[data-palette="purple"] .nav nav a.active{background:var(--accent)}
 :root[data-palette="purple"] .hero{margin:1.5rem 0 0;padding:3.5rem 2.5rem;border-radius:24px;background:var(--hero-bg);border-bottom:none}
@@ -153,3 +157,28 @@ body{font-family:var(--font)}
 .apply-theme select{padding:.4rem .6rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;font-size:.85rem;cursor:pointer}
 .apply-theme select:hover,.apply-theme select:focus-visible{border-color:var(--accent);outline:none}
 @media (max-width:720px){.apply-theme label{display:none}}
+
+/* ===== responsive: tablet and phone ===== */
+.contact-card{max-width:100%;min-width:0;overflow-wrap:anywhere}
+@media (max-width:1000px){
+  .nav{flex-wrap:wrap;justify-content:flex-start;row-gap:.4rem}
+  .nav .apply-theme{margin-left:auto}
+  .nav nav{order:3;width:100%;margin-left:0;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding-bottom:.2rem}
+  .nav nav::-webkit-scrollbar{display:none}
+  .nav nav a{flex:none}
+  html{scroll-padding-top:7rem}
+}
+@media (max-width:720px){
+  :root[data-palette="purple"] section:nth-of-type(even):not(.hero):not(.stats){padding-left:.9rem;padding-right:.9rem}
+  .contact-row{flex-direction:column}
+  .contact-card{width:100%}
+}
+.projects-grid{grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr))}
+.proj{min-width:0}
+.proj h3,.proj p{overflow-wrap:anywhere}
+@media (max-width:480px){
+  .nav{gap:.5rem;padding:.6rem .9rem}
+  .brand{font-size:.95rem;gap:.45rem;min-width:0}
+  .apply-theme select{padding:.35rem .3rem;font-size:.78rem;max-width:8.6rem}
+  #theme{flex:none;width:2rem;height:2rem}
+}
